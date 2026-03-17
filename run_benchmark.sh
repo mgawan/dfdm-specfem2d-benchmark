@@ -81,6 +81,7 @@ SPECFEM_STATIONS="${SPECFEM_DIR}/DATA/STATIONS"
 DFDM_NPROC=${DFDM_NPROC:-4}
 # Always record all 9 benchmark receivers in DFDM output files
 DFDM_RECEIVER_ELEMS=${DFDM_RECEIVER_ELEMS:-"[0, 1, 2, 3, 4, 5, 6, 7, 8]"}
+DFDM_SOURCE_ELEM=${DFDM_SOURCE_ELEM:-"4"}
 
 # SPECFEM2D MPI tasks (can be overridden via command line $2)
 SPECFEM_NPROC=${2:-4}
@@ -148,7 +149,7 @@ if [ -n "${_SPECFEM_REF_DIR:-}" ]; then
 fi
 
 # Compute derived parameters
-TOTAL_SIM_TIME=1800.0
+TOTAL_SIM_TIME=10000.0
 DT=$BENCH_DT
 NSTEP=$(python3 -c "print(int(${TOTAL_SIM_TIME} / ${DT}))")
 TOTAL_TIME=$TOTAL_SIM_TIME

@@ -17,11 +17,11 @@ NOISE_TOMOGRAPHY                = 0
 SAVE_FORWARD                    = .false.
 
 # parameters concerning partitioning
-NPROC                           = 4
+NPROC                           = 128
 
 # time step parameters
 # total number of time steps
-NSTEP                           = 18000
+NSTEP                           = 100000
 
 # duration of a time step (see section "How to choose the time step" of the manual for how to do this)
 DT                              = 0.1
